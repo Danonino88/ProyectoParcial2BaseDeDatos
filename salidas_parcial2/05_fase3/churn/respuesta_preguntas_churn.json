@@ -1,0 +1,36 @@
+{
+  "pca5_varianza_explicada": 0.5584937223870978,
+  "macro_f1": {
+    "Regresión Logística": 0.7973253981066976,
+    "XGBoost": 0.8644055397453165,
+    "Red Neuronal": 0.8629872096254471,
+    "Logística PCA-5": 0.7801116213547684,
+    "XGBoost PCA-5": 0.825136484265495
+  },
+  "degradacion": {
+    "logistica": 0.017213776751929144,
+    "xgboost": 0.03926905547982151
+  },
+  "mejor_modelo_completo": "XGBoost",
+  "variable_mejor_transicion": {
+    "variable": "dias_envio_promedio",
+    "auc_0_vs_1": 0.8309633409220849,
+    "auc_1_vs_2": 0.7808904137023167,
+    "auc_promedio": 0.8059268773122008
+  },
+  "canal_mayor_fn_clase2": {
+    "canal": "organico",
+    "fn_rate": 0.1228678038379531,
+    "modelo": "XGBoost"
+  },
+  "red_neuronal": {
+    "epocas_entrenadas": 150,
+    "mejor_epoca": 150,
+    "inicio_sobreajuste": 37
+  },
+  "xgboost": {
+    "max_arboles": 1000,
+    "learning_rate": 0.05,
+    "best_iteration": 807
+  }
+}

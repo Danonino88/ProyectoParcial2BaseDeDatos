@@ -1,0 +1,90 @@
+{
+  "definicion_clases": {
+    "origen": "consumo_kwh",
+    "calculado_solo_train": true,
+    "clase0": "consumo <= 122.339996",
+    "clase1": "122.339996 < consumo <= 182.162003",
+    "clase2": "consumo > 182.162003",
+    "consumo_excluido_de_predictores": true
+  },
+  "pregunta_1_red_neuronal_temp_mayor_30_industrial": {
+    "n_subset": 35872,
+    "critical_real": 10958,
+    "tp": 9802,
+    "fn": 1156,
+    "fp": 7765,
+    "recall_clase2": 0.8945062967694019,
+    "precision_clase2": 0.5579780269823784
+  },
+  "pregunta_2_pca_fisico": {
+    "varianza_pc1": 0.27360898437699116,
+    "varianza_pc2": 0.2732924873745561,
+    "componente_mayor_separacion": 1,
+    "separacion_clase0_1": 0.9161390215456031,
+    "variables_dominantes": [
+      {
+        "variable": "corriente_a",
+        "loading": -0.8999864137152795
+      },
+      {
+        "variable": "temperatura_c",
+        "loading": 0.43882605953095033
+      },
+      {
+        "variable": "voltaje_v",
+        "loading": -0.0035784438349153362
+      },
+      {
+        "variable": "factor_potencia",
+        "loading": 0.0007775420691337151
+      }
+    ]
+  },
+  "pregunta_3_infraestructura": {
+    "modelo_usado": "Red Neuronal",
+    "filas": [
+      {
+        "infraestructura": "Antigua <2005",
+        "n": 206082,
+        "tasa_critica_real": 0.09655379897322425,
+        "tasa_error_clasificacion": 0.20013877970904786
+      },
+      {
+        "infraestructura": "Moderna >=2005",
+        "n": 470104,
+        "tasa_critica_real": 0.10066495924306111,
+        "tasa_error_clasificacion": 0.20529712574238893
+      }
+    ]
+  },
+  "metricas": {
+    "Regresión Logística": {
+      "accuracy": 0.7035800800371496,
+      "macro_f1": 0.6469863155631609,
+      "recall_clase2": 0.8226149566355629,
+      "precision_clase2": 0.3829883019469025
+    },
+    "XGBoost": {
+      "accuracy": 0.7947961063967607,
+      "macro_f1": 0.7530318313965734,
+      "recall_clase2": 0.8075898900641048,
+      "precision_clase2": 0.5394338066516238
+    },
+    "Red Neuronal": {
+      "accuracy": 0.7962749894259863,
+      "macro_f1": 0.7554964712987186,
+      "recall_clase2": 0.8017286264708825,
+      "precision_clase2": 0.5497266310334923
+    }
+  },
+  "red_neuronal": {
+    "epocas_entrenadas": 150,
+    "mejor_epoca": 143,
+    "inicio_sobreajuste": 68
+  },
+  "xgboost": {
+    "max_arboles": 1000,
+    "learning_rate": 0.05,
+    "best_iteration": 999
+  }
+}

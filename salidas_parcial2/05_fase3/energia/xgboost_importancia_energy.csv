@@ -1,0 +1,16 @@
+﻿variable,gain
+zona=bajio_manufactura,815.5497436523438
+corriente_a,687.4852905273438
+zona=norte_industrial,584.1744384765625
+hora_sin,306.7236022949219
+zona=sur_residencial,93.74600982666016
+hora_cos,85.42314910888672
+zona=centro_urbano,76.08467102050781
+zona=costa_turistica,54.45223617553711
+factor_potencia,32.46737289428711
+temperatura_c,23.419408798217773
+voltaje_v,10.992539405822754
+humedad_pct,4.356101036071777
+velocidad_viento,4.10354471206665
+anio_instalacion,4.023742198944092
+capacidad_mw,3.9298348426818848

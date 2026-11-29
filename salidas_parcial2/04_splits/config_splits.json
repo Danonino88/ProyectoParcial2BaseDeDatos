@@ -1,0 +1,26 @@
+{
+  "fraude": {
+    "criterio": "temporal",
+    "train": "timestamp < 2025-09-01",
+    "valid": "2025-09-01 <= timestamp < 2025-11-01",
+    "test": "timestamp >= 2025-11-01"
+  },
+  "churn": {
+    "criterio": "estratificado_determinista_por_usuario",
+    "proporciones": [
+      0.7,
+      0.15,
+      0.15
+    ],
+    "seed_o_azar": "NO: orden pseudo-hash determinista"
+  },
+  "energia": {
+    "criterio": "temporal_por_hora_idx",
+    "limites": {
+      "min": 0,
+      "train_end": 18395,
+      "valid_end": 22337,
+      "max": 26279
+    }
+  }
+}

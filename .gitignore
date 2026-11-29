@@ -1,0 +1,20 @@
+# Bases de datos grandes
+*.db
+*.db-wal
+*.db-shm
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Modelos y matrices generadas
+*.npz
+
+# Modelos XGBoost generados
+xgboost_*.json
+
+# Archivos temporales
+*.tmp
+.DS_Store
+Thumbs.db

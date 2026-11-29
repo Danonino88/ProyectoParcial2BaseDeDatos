@@ -1,0 +1,10 @@
+﻿base,tabla,filas,ids_unicos,duplicados_por_id
+fintech_fraud.db,clientes,502500,500000,2500
+fintech_fraud.db,comercios,50250,50000,250
+fintech_fraud.db,transacciones,4284000,4200000,84000
+ecommerce_churn_ltv.db,usuarios,804000,800000,4000
+ecommerce_churn_ltv.db,sesiones_web,3060000,3000000,60000
+ecommerce_churn_ltv.db,ordenes_compra,1530000,1500000,30000
+smart_grid_energy.db,subestaciones,200,200,0
+smart_grid_energy.db,lecturas_medidores,4590000,4500000,90000
+smart_grid_energy.db,telemetria_clima,808000,800000,8000

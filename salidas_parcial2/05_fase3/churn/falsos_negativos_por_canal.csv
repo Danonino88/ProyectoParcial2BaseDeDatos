@@ -1,0 +1,19 @@
+﻿modelo,canal,clase2_real,falsos_negativos,fn_rate
+Regresión Logística,__missing__,1372,59,0.043002915451895045
+Regresión Logística,email,3754,178,0.047416089504528504
+Regresión Logística,organico,3752,221,0.05890191897654584
+Regresión Logística,paid_search,3649,211,0.05782406138668128
+Regresión Logística,referido,3652,211,0.05777656078860898
+Regresión Logística,social_ads,6457,173,0.026792628155490165
+XGBoost,__missing__,1372,129,0.09402332361516035
+XGBoost,email,3754,363,0.09669685668620139
+XGBoost,organico,3752,461,0.1228678038379531
+XGBoost,paid_search,3649,404,0.11071526445601534
+XGBoost,referido,3652,403,0.11035049288061337
+XGBoost,social_ads,6457,535,0.08285581539414588
+Red Neuronal,__missing__,1372,132,0.09620991253644315
+Red Neuronal,email,3754,371,0.0988279168886521
+Red Neuronal,organico,3752,434,0.11567164179104478
+Red Neuronal,paid_search,3649,388,0.10633050150726227
+Red Neuronal,referido,3652,385,0.10542168674698796
+Red Neuronal,social_ads,6457,515,0.07975840173455165

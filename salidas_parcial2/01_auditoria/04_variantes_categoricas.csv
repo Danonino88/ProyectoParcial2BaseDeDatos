@@ -1,0 +1,97 @@
+﻿base,tabla,columna,original,normalizado,cantidad
+fintech_fraud.db,clientes,segmento,Masivo,masivo,314207
+fintech_fraud.db,clientes,segmento,Preferente,preferente,98751
+fintech_fraud.db,clientes,segmento,Banca_Privada,banca_privada,35873
+fintech_fraud.db,clientes,segmento,,,30104
+fintech_fraud.db,clientes,segmento,  masivo ,masivo,16503
+fintech_fraud.db,clientes,segmento,  preferente ,preferente,5255
+fintech_fraud.db,clientes,segmento,  banca_privada ,banca_privada,1807
+fintech_fraud.db,comercios,categoria_mcc,Electronica,electronica,7555
+fintech_fraud.db,comercios,categoria_mcc,Supermercado,supermercado,7517
+fintech_fraud.db,comercios,categoria_mcc,Cripto,cripto,7479
+fintech_fraud.db,comercios,categoria_mcc,Viajes,viajes,7439
+fintech_fraud.db,comercios,categoria_mcc,Gaming,gaming,7430
+fintech_fraud.db,comercios,categoria_mcc,Restaurantes,restaurantes,7371
+fintech_fraud.db,comercios,categoria_mcc,,,3027
+fintech_fraud.db,comercios,categoria_mcc,  cripto ,cripto,436
+fintech_fraud.db,comercios,categoria_mcc,  restaurantes ,restaurantes,428
+fintech_fraud.db,comercios,categoria_mcc,  viajes ,viajes,400
+fintech_fraud.db,comercios,categoria_mcc,  supermercado ,supermercado,400
+fintech_fraud.db,comercios,categoria_mcc,  gaming ,gaming,386
+fintech_fraud.db,comercios,categoria_mcc,  electronica ,electronica,382
+fintech_fraud.db,comercios,pais,MX,mx,29347
+fintech_fraud.db,comercios,pais,US,us,6657
+fintech_fraud.db,comercios,pais,CO,co,3096
+fintech_fraud.db,comercios,pais,,,2979
+fintech_fraud.db,comercios,pais,BR,br,2695
+fintech_fraud.db,comercios,pais,ES,es,2321
+fintech_fraud.db,comercios,pais,  mx ,mx,1504
+fintech_fraud.db,comercios,pais,NG,ng,874
+fintech_fraud.db,comercios,pais,  us ,us,363
+fintech_fraud.db,comercios,pais,  co ,co,137
+fintech_fraud.db,comercios,pais,  es ,es,131
+fintech_fraud.db,comercios,pais,  br ,br,115
+fintech_fraud.db,comercios,pais,  ng ,ng,31
+fintech_fraud.db,transacciones,moneda,MXN,mxn,3139115
+fintech_fraud.db,transacciones,moneda,USD,usd,573326
+fintech_fraud.db,transacciones,moneda,,,256676
+fintech_fraud.db,transacciones,moneda,  mxn ,mxn,164538
+fintech_fraud.db,transacciones,moneda,EUR,eur,114017
+fintech_fraud.db,transacciones,moneda,  usd ,usd,30292
+fintech_fraud.db,transacciones,moneda,  eur ,eur,6036
+fintech_fraud.db,transacciones,dispositivo,Android,android,1568734
+fintech_fraud.db,transacciones,dispositivo,iOS,ios,1225748
+fintech_fraud.db,transacciones,dispositivo,Web,web,649096
+fintech_fraud.db,transacciones,dispositivo,POS_Fisico,pos_fisico,382373
+fintech_fraud.db,transacciones,dispositivo,,,256490
+fintech_fraud.db,transacciones,dispositivo,  android ,android,82726
+fintech_fraud.db,transacciones,dispositivo,  ios ,ios,64188
+fintech_fraud.db,transacciones,dispositivo,  web ,web,34358
+fintech_fraud.db,transacciones,dispositivo,  pos_fisico ,pos_fisico,20287
+ecommerce_churn_ltv.db,usuarios,canal_adquisicion,Email,email,144552
+ecommerce_churn_ltv.db,usuarios,canal_adquisicion,Organico,organico,143597
+ecommerce_churn_ltv.db,usuarios,canal_adquisicion,Paid_Search,paid_search,143379
+ecommerce_churn_ltv.db,usuarios,canal_adquisicion,Referido,referido,143376
+ecommerce_churn_ltv.db,usuarios,canal_adquisicion,Social_Ads,social_ads,142878
+ecommerce_churn_ltv.db,usuarios,canal_adquisicion,,,48351
+ecommerce_churn_ltv.db,usuarios,canal_adquisicion,  social_ads ,social_ads,7642
+ecommerce_churn_ltv.db,usuarios,canal_adquisicion,  referido ,referido,7628
+ecommerce_churn_ltv.db,usuarios,canal_adquisicion,  organico ,organico,7590
+ecommerce_churn_ltv.db,usuarios,canal_adquisicion,  paid_search ,paid_search,7580
+ecommerce_churn_ltv.db,usuarios,canal_adquisicion,  email ,email,7427
+ecommerce_churn_ltv.db,sesiones_web,dispositivo_os,Windows,windows,684446
+ecommerce_churn_ltv.db,sesiones_web,dispositivo_os,macOS,macos,683789
+ecommerce_churn_ltv.db,sesiones_web,dispositivo_os,Android,android,682226
+ecommerce_churn_ltv.db,sesiones_web,dispositivo_os,iOS,ios,682003
+ecommerce_churn_ltv.db,sesiones_web,dispositivo_os,,,183453
+ecommerce_churn_ltv.db,sesiones_web,dispositivo_os,  android ,android,36153
+ecommerce_churn_ltv.db,sesiones_web,dispositivo_os,  ios ,ios,36077
+ecommerce_churn_ltv.db,sesiones_web,dispositivo_os,  windows ,windows,36041
+ecommerce_churn_ltv.db,sesiones_web,dispositivo_os,  macos ,macos,35812
+smart_grid_energy.db,subestaciones,zona,Centro_Urbano,centro_urbano,43
+smart_grid_energy.db,subestaciones,zona,Sur_Residencial,sur_residencial,41
+smart_grid_energy.db,subestaciones,zona,Norte_Industrial,norte_industrial,41
+smart_grid_energy.db,subestaciones,zona,Costa_Turistica,costa_turistica,40
+smart_grid_energy.db,subestaciones,zona,Bajio_Manufactura,bajio_manufactura,35
+smart_grid_energy.db,lecturas_medidores,zona,Centro_Urbano,centro_urbano,880434
+smart_grid_energy.db,lecturas_medidores,zona,Norte_Industrial,norte_industrial,841626
+smart_grid_energy.db,lecturas_medidores,zona,Sur_Residencial,sur_residencial,840890
+smart_grid_energy.db,lecturas_medidores,zona,Costa_Turistica,costa_turistica,818526
+smart_grid_energy.db,lecturas_medidores,zona,Bajio_Manufactura,bajio_manufactura,717465
+smart_grid_energy.db,lecturas_medidores,zona,,,274828
+smart_grid_energy.db,lecturas_medidores,zona,  centro_urbano ,centro_urbano,46456
+smart_grid_energy.db,lecturas_medidores,zona,  norte_industrial ,norte_industrial,44545
+smart_grid_energy.db,lecturas_medidores,zona,  sur_residencial ,sur_residencial,44229
+smart_grid_energy.db,lecturas_medidores,zona,  costa_turistica ,costa_turistica,43256
+smart_grid_energy.db,lecturas_medidores,zona,  bajio_manufactura ,bajio_manufactura,37745
+smart_grid_energy.db,telemetria_clima,zona,Sur_Residencial,sur_residencial,145023
+smart_grid_energy.db,telemetria_clima,zona,Norte_Industrial,norte_industrial,144391
+smart_grid_energy.db,telemetria_clima,zona,Bajio_Manufactura,bajio_manufactura,144315
+smart_grid_energy.db,telemetria_clima,zona,Costa_Turistica,costa_turistica,144003
+smart_grid_energy.db,telemetria_clima,zona,Centro_Urbano,centro_urbano,143973
+smart_grid_energy.db,telemetria_clima,zona,,,48478
+smart_grid_energy.db,telemetria_clima,zona,  costa_turistica ,costa_turistica,7612
+smart_grid_energy.db,telemetria_clima,zona,  norte_industrial ,norte_industrial,7586
+smart_grid_energy.db,telemetria_clima,zona,  bajio_manufactura ,bajio_manufactura,7563
+smart_grid_energy.db,telemetria_clima,zona,  centro_urbano ,centro_urbano,7538
+smart_grid_energy.db,telemetria_clima,zona,  sur_residencial ,sur_residencial,7518
